@@ -1,1 +1,2 @@
-Welcome to the mechatronics wiki!
+Website
+http://jhu-cisst.github.io/mechatronics/
